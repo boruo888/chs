@@ -1,0 +1,9 @@
+# CHS 核心依赖（Python >= 3.10）
+numpy>=1.26
+pandas>=2.0
+pyarrow>=15.0
+scikit-learn>=1.4
+lightgbm>=4.3
+
+# 可选：CHSNet 神经网络分支（无 GPU 也可用 CPU 跑，但很慢）
+# torch>=2.4  （GPU 建议按 CUDA 版本安装，如 --index-url https://download.pytorch.org/whl/cu118）

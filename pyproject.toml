@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chs-system"
+version = "0.1.0"
+description = "CHS — Cross-sectional Horizon System：A 股 10 日走势概率预测（β+α 两层、共形校准、走势形态语言）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "CHS Contributors" }]
+keywords = ["quant", "a-share", "10-day-forecast", "conformal-prediction", "lightgbm", "alpha", "regime"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "pyarrow>=15.0",
+    "scikit-learn>=1.4",
+    "lightgbm>=4.3",
+]
+
+[project.optional-dependencies]
+nn = ["torch>=2.4"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+chs = "chs.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["chs*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
