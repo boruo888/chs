@@ -23,3 +23,15 @@ Thumbs.db
 
 # 本机快捷入口（指向本地便携运行时）
 chs.cmd
+
+# 私有：仿真台部署脚本 / 站点（含 FTP 与入库令牌等凭据，不对外公开）
+/web/
+/scripts/web_deploy.py
+/scripts/web_db_reset.py
+/scripts/web_push_chs.py
+/docs/web_仿真台.md
+/reports/_site/
+/reports/_site_top.png
+/reports/_diagram.html
+/reports/_diagram.png
+/reports/_preview*.png

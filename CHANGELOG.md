@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 2026-12-31（文档改版 2）
+
+- README / README.en / docs/methodology.md / seqnet.py 中对比项目的相关表述与名词统一为**开源的 Kronos**（shiyu-coder/Kronos，金融 K 线基座模型），相关对比描述按其真实特性重写（K 线 token 化 + 自回归预训练 + 采样路径、mini/small/base 开源权重规模）
+
+## 2026-12-31（文档改版）
+
+- README 参考开源 Kronos 的展示风格重排：居中标题 + 徽章行（License / Python / Tests / Live Demo / WeChat）、架构图、News、在线演示、样本外成绩、路线图、社区、致谢
+- 新增「在线演示 · CHS 仿真台」章节：https://www.chinahs.net 的 7 个页面说明 + 5 张实拍截图（`assets/site_*.png`）
+- 新增架构图 `assets/architecture.png`；新增「社区 · 加入微信群」章节与微信码 `assets/wechat_group.png`
+- 新增 `assets/` 目录；`.gitignore` 增加私有仿真台部署文件（含凭据，不对外公开）
+
 ## v0.1.0 — 2026-12-30
 
 首个公开版本，围绕「A 股 10 日走势概率预测」构建完整闭环：
